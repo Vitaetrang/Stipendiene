@@ -1,7 +1,12 @@
 # transfer.md – handoff for the next session
 
-## Current state (2026-12-03, Mon/Thu run)
-- Run 2026-12-03 (no run logged 2026-11-30): no new year-1 money, but **new route: DAAD VORsprung** (online T-course equivalent from home country):
+## Current state (2026-12-07, Mon/Thu run)
+- Run 2026-12-07: no new year-1 money. TH Deggendorf Deutschlandstipendium 2027/28: 1 Nov-15 Dec 2026 (Primuss), freshmen need HZB grade <= 1.5,
+  no nationality rule -> spaeter (too early). DAAD VORsprung EN page: participation "subject to the legally established alternative university
+  entrance requirements in your federal state"; OESD still not named; partner PDF on static.daad.de redirects to study-guide.com (fetch not approved again).
+  FernUni Hagen project partners: FH Aachen, TU Berlin, RUB, ISSK Mainz, g.a.s.t., ZfA. Uni Stuttgart Dstip 2027/28 still not out.
+  Bundestag kw46 page (Stand 06.12.): no 2nd/3rd reading of 21/8405. AA Vietnam Sperrkonto page (dated 2024) names no amount. HTWG Konstanz fetch not approved.
+- Previous run 2026-12-03 (no run logged 2026-11-30): no new year-1 money, but **new route: DAAD VORsprung** (online T-course equivalent from home country):
   entry B2 or B1 + 4-week intensive course; Goethe/telc B1, TestDaF 3, "language school certificates" accepted, OESD NOT named (ask info.vorsprung@daad.de);
   100 EUR per German module (max 4), DAAD pays TestAS + TestDaF; up to 35 weeks; ends with TestAS + TestDaF -> HZB for selected programmes at partner unis.
   Portal 15 Jan - 15 Jun 2027 (DAAD application page); flyer says starts March and August. FH Dortmund accepts VORsprung grads for Mechanical Engineering (German, B2).
@@ -135,7 +140,7 @@
 5. Did either parent study at a university? Age at start? (Both decide B-First.)
 
 ## Next steps
-00000. **DAAD VORsprung**: get partner-university list (study-guide.com, ask owner to paste URL or try DAAD pages); ask whether OESD B1 counts, whether TestAS can be taken in Vietnam, whether VGU students are eligible; watch portal opening 15 Jan 2027. Check other partners (Wuppertal, FernUni Hagen, Westfaelische Hochschule, HS Niederrhein) for Maschinenbau.
+00000. **DAAD VORsprung**: get partner-university list (study-guide.com/de/studiengaenge/?hec-vorsprung=1 needs approval - ask the owner to paste that URL in a live chat; static.daad.de partnerhochschulen.pdf only redirects there); ask whether OESD B1 counts, whether TestAS can be taken in Vietnam, whether VGU students are eligible; watch portal opening 15 Jan 2027. Check other partners (Wuppertal, FernUni Hagen, Westfaelische Hochschule, HS Niederrhein) for Maschinenbau.
 0000. Watch Uni Stuttgart Dstip 2027/28 call (Dec 2026); TU Braunschweig / HTWG Konstanz 2027 Dstip windows (spring 2027); whether TU BS accepts Studienkolleg graduates as incoming freshmen.
 000. Uni Tuebingen Come to Stay: exact 2027 deadline, whether direct HZB is required, OESD accepted, which degree programmes (engineering? no MB). Low priority vs BTU Bruecke.
 00. BTU Bruecke zum Studium: confirm 1 Mar-15 Jul 2027 window is for WS 2027/28 (page typo), current certificate list (OESD 70/100?), whether 2 VGU years give direct HZB for Maschinenbau, visa type, confirm "no further fees" and DSH fee. Blocked account: watch Bundestag vote on 21/8405 after the 11 Nov hearing (475/503/563 resolved 2026-11-20).
@@ -190,3 +195,4 @@
 - 2026-11-25 – Owner asked for 2 runs per week: scheduled task changed to Mon + Thu 06:47 Vietnam time.
 - 2026-11-26 – Mon/Thu run: nothing new for year 1; Goettingen Deutschlandstipendium needs enrolment (spaeter), Stuttgart 2027/28 call not out yet; BAfoeG no vote yet.
 - 2026-12-03 – Mon/Thu run: no new year-1 money; DAAD VORsprung (online T-course route from B1, FH Dortmund Maschinenbau) added, Konstanz Studienkolleg test is online; Stuttgart call not out; BAfoeG no vote yet.
+- 2026-12-07 – Mon/Thu run: no new year-1 money; TH Deggendorf Deutschlandstipendium (15 Dec 2026, grade 1.5, too early) noted, VORsprung partner list still unreachable; Stuttgart call not out; BAfoeG no vote yet.

@@ -1,6 +1,6 @@
 # Stipendien-Liste (scholarship list)
 
-Stand (as of): 2026-12-03 · **Ziel (goal): neuer Bachelor in Deutschland (Maschinenbau (mechanical engineering) o. ä.)** · Deutsch ca. B1
+Stand (as of): 2026-12-07 · **Ziel (goal): neuer Bachelor in Deutschland (Maschinenbau (mechanical engineering) o. ä.)** · Deutsch ca. B1
 
 **Passung (fit):** hoch = für dich als Erstsemester (first-year student) · mittel = mit Bedingungen (conditions) · nein = passt nicht · später (later) = Master
 
@@ -310,6 +310,15 @@ Stand (as of): 2026-12-03 · **Ziel (goal): neuer Bachelor in Deutschland (Masch
 - **Uni Stuttgart Deutschlandstipendium:** Runde 2027/28 noch **nicht veröffentlicht (published)**. Keine Änderung.
 - **BAföG / Sperrkonto (blocked account):** nichts Neues. Bundestag-Seite (Stand 2.12.2026): noch **keine Abstimmung (vote)**. Die 992 € / Monat gelten weiter (still apply). https://www.bundestag.de/dokumente/textarchiv/2026/kw46-pa-forschung-1230884
 - ⚠️ Freiberg (SS 2027): uni-assist **15. Dez. 2026**; KIT Studienkolleg und BTU (SS 2027): **15. Jan. 2027**; Frankfurt Studienkolleg Test (SS 2027): **16. Jan. 2027**; Deutschlandstipendium HAW Hamburg: bis **31. Dez. 2026** – alles für dich zu früh (APS und B1-Zertifikat fehlen noch). **VORsprung-Portal öffnet am 15. Jan. 2027** (Frist erst 15. Juni).
+
+**2026-12-07 – Suche (search, Mo + Do)**
+- **Heute kein neues Geld für das 1. Jahr gefunden.**
+- **Deutschlandstipendium TH Deggendorf (Bayern)** – 300 € / Monat (3.600 € / Jahr). Auch Erstsemester (first-year students), aber nur mit Schulnote (school grade) **1,5 oder besser** (deutsche Skala (scale)). Nationalität nicht genannt. Runde 2027/28: **1. Nov. – 15. Dez. 2026** im Portal Primuss. Für dich **zu früh** (du hast noch keine Zulassung (admission)), nächste Runde wohl (probably) Nov./Dez. 2027. Achtung (attention): Bayern – Nicht-EU-Studierende zahlen dort vielleicht Gebühren (fees); die Seite nennt nur die Gebührenordnung (fee regulations), keinen Betrag → prüfen (check). – Passung **später**. https://ec.th-deg.de/de/studieninteressierte/finanzierung-und-stipendien
+- **DAAD VORsprung – Update:** Die DAAD-Seite sagt: Die Teilnahme gilt nach den Regeln (rules) für den **alternativen Hochschulzugang (alternative university entrance)** im jeweiligen Bundesland. Start-Niveau **B2**, mit **B1** zuerst 4 Wochen Intensivkurs. ÖSD wird weiter **nicht genannt** → info.vorsprung@daad.de fragen. Die Partnerliste (Link vom DAAD) führt zu study-guide.com – heute wieder nicht geöffnet. Die FernUni Hagen nennt als Projekt-Partner u. a. **FH Aachen, TU Berlin, Ruhr-Uni Bochum, ISSK Mainz** (welche Studiengänge, steht dort nicht). Bewerbung weiter **15. Jan. – 15. Juni 2027**. https://www.daad.de/en/the-daad/intersecting-dimensions-topics/digitalisation/vorsprung/ · https://www.fernuni-hagen.de/international-office/projekte/projekt-vorsprung.shtml
+- **Uni Stuttgart Deutschlandstipendium:** Runde 2027/28 noch **nicht veröffentlicht (published)**. Keine Änderung.
+- **BAföG / Sperrkonto (blocked account):** nichts Neues. Bundestag-Seite (Stand 6.12.2026): nur 1. Lesung (reading) und Anhörung (hearing), **keine Abstimmung (vote)**, kein Termin. Die Seite vom Auswärtigen Amt Vietnam nennt keinen Betrag. Die 992 € / Monat gelten weiter (still apply). https://www.bundestag.de/dokumente/textarchiv/2026/kw46-pa-forschung-1230884
+- **TestAS:** weiter kein Testzentrum in Vietnam gefunden.
+- ⚠️ Freiberg (SS 2027): uni-assist **15. Dez. 2026**; Deutschlandstipendium TH Deggendorf: **15. Dez. 2026**; Deutschlandstipendium HAW Hamburg: bis **31. Dez. 2026**; KIT Studienkolleg und BTU (SS 2027): **15. Jan. 2027**; Frankfurt Studienkolleg Test (SS 2027): **16. Jan. 2027** – alles für dich zu früh (APS und B1-Zertifikat fehlen noch). **VORsprung-Portal öffnet am 15. Jan. 2027** (Frist erst 15. Juni).
 
 ## Abgelaufen (expired) / nächste Runde
 - 2026-10-31: Deutschlandstipendium 2026/27 (FU Berlin, TUM) – vorbei, nächste Runde Sommer 2027.
