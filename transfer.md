@@ -1,7 +1,9 @@
 # transfer.md – handoff for the next session
 
-## Current state (2026-12-07, Mon/Thu run)
-- Run 2026-12-07: no new year-1 money. TH Deggendorf Deutschlandstipendium 2027/28: 1 Nov-15 Dec 2026 (Primuss), freshmen need HZB grade <= 1.5,
+## Current state (2026-12-10, Mon/Thu run)
+- Run 2026-12-10: nothing new. Uni Wuppertal VORsprung page says participation is free (conflicts with DAAD 100 EUR/German module -> ask); 2026 round was 9 Feb-30 Jun 2026; no programmes/level/OESD named.
+  Uni Stuttgart Dstip 2027/28 still not out. Bundestag kw46 page (Stand 09.12.): no vote on 21/8405. AA Vietnam Sperrkonto page (2024) names no amount. KIT entrance-test page (stk.kit.edu/english/1629.php) last changed Mar 2025, no 2027 dates. Hector scholarship page unreadable again.
+- Previous run 2026-12-07: no new year-1 money. TH Deggendorf Deutschlandstipendium 2027/28: 1 Nov-15 Dec 2026 (Primuss), freshmen need HZB grade <= 1.5,
   no nationality rule -> spaeter (too early). DAAD VORsprung EN page: participation "subject to the legally established alternative university
   entrance requirements in your federal state"; OESD still not named; partner PDF on static.daad.de redirects to study-guide.com (fetch not approved again).
   FernUni Hagen project partners: FH Aachen, TU Berlin, RUB, ISSK Mainz, g.a.s.t., ZfA. Uni Stuttgart Dstip 2027/28 still not out.
@@ -196,3 +198,4 @@
 - 2026-11-26 – Mon/Thu run: nothing new for year 1; Goettingen Deutschlandstipendium needs enrolment (spaeter), Stuttgart 2027/28 call not out yet; BAfoeG no vote yet.
 - 2026-12-03 – Mon/Thu run: no new year-1 money; DAAD VORsprung (online T-course route from B1, FH Dortmund Maschinenbau) added, Konstanz Studienkolleg test is online; Stuttgart call not out; BAfoeG no vote yet.
 - 2026-12-07 – Mon/Thu run: no new year-1 money; TH Deggendorf Deutschlandstipendium (15 Dec 2026, grade 1.5, too early) noted, VORsprung partner list still unreachable; Stuttgart call not out; BAfoeG no vote yet.
+- 2026-12-10 – Mon/Thu run: nothing new; Wuppertal VORsprung 'free' vs DAAD 100 EUR/module noted; Stuttgart call not out; BAfoeG no vote yet.
